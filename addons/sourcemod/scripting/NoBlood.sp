@@ -15,7 +15,7 @@ public Plugin myinfo =
 	name = "NoBlood",
 	author = "Bara, IT-KiLLER",
 	description = "Hide blood",
-	version = "1.0.2",
+	version = "1.0.3",
 	url = "https://github.com/IT-KiLLER"
 };
 
